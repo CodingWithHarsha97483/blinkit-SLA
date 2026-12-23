@@ -22,4 +22,4 @@ sum of store_id = 59229
 The medians (delivery 9.0000 min, distance 1.8000 km) were calculated before any value was replaced.
 
 ## AI help
-An AI assistant helped write code/part_a.py, code/part_b.py.
+An AI assistant helped write code/part_a.py and code/part_b.py.
